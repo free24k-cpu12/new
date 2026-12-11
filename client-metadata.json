@@ -1,13 +1,13 @@
 {
   "client_id": "https://free24k-cpu12.github.io/new/client-metadata.json",
   "client_name": "KSP Muse",
+  "client_uri": "https://free24k-cpu12.github.io/new/",
   "redirect_uris": [
     "https://agent.meta.ai/api/hatch/oauth/callback"
   ],
-  "grant_types": [
-    "authorization_code",
-    "refresh_token"
-  ],
+  "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
-  "token_endpoint_auth_method": "none"
+  "token_endpoint_auth_method": "none",
+  "scope": "all:read",
+  "application_type": "web"
 }
